@@ -14,8 +14,8 @@ npm install
 npm run dev
 ```
 
-## Canlı Yayın (Build)
+## Canlı Yayın 
 ```bash
-npm run build
+https://ogrenci-takip-sistemi-tbfr.netlify.app/
 ```
-Oluşan `dist` klasörü Netlify üzerinden doğrudan yayına alınabilir.
+Sitenin Canlı daki linki
