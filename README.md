@@ -1,6 +1,6 @@
 # Öğrenci Ders, Sınav ve Not Takip Sistemi
 
-Modern web geliştirme proje yönergesine uygun olarak **ReactJS**, **Pure CSS** ve **LocalStorage** kullanılarak geliştirilmiş mobil uyumlu öğrenci takip uygulamasıdır.
+Modern web geliştirmeye uygun olarak **ReactJS**, **Pure CSS** ve **LocalStorage** kullanılarak geliştirilmiş mobil uyumlu öğrenci takip uygulamasıdır.
 
 ## Özellikler
 - **Kullanıcı Kayıt & Giriş Sistemi:** Ad Soyad ve Şifre ile `LocalStorage` tabanlı kayıt olma ve giriş yapma.
