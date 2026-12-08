@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { createUserObject } from '../Interfaces/courseModel';
 
+// AuthPage componenti, kullanıcıya giriş yapma veya kayıt olma işlemleri için bir sayfa sunar. Bu sayfa, kullanıcıya ad soyad ve şifre girmesi için bir form sağlar ve girilen bilgilere göre kullanıcıyı doğrular veya yeni bir kullanıcı oluşturur.
+
 function AuthPage({ onLoginSuccess }) {
   const [isRegisterMode, setIsRegisterMode] = useState(false);
   const [fullName, setFullName] = useState('');

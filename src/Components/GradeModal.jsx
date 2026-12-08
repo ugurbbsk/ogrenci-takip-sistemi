@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { calculateCourseResult } from '../utils/gradeCalculator';
 
+// GradeModal componenti, kullanıcıya vize ve final sınav notlarını girmesi için bir modal penceresi sunar. Bu modal, kullanıcıya 100'lük sisteme göre notları girmesi için bir form sağlar ve girilen notlara göre ders ortalamasını ve harf notunu hesaplar.
+
 function GradeModal({ isOpen, onClose, course, onSaveGrades }) {
   const [midterm, setMidterm] = useState('');
   const [finalScore, setFinalScore] = useState('');

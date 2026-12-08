@@ -8,6 +8,8 @@ export const DAYS_OF_WEEK = [
   'Pazar',
 ];
 
+// Kullanıcı nesnesi oluşturmak için bir yardımcı fonksiyon. Bu fonksiyon, kullanıcı adı ve şifreyi alır ve bir kullanıcı nesnesi döndürür.
+
 export function createUserObject({ fullName, password }) {
   return {
     id: Date.now().toString(),
@@ -16,6 +18,8 @@ export function createUserObject({ fullName, password }) {
     createdAt: new Date().toISOString(),
   };
 }
+
+// Ders nesnesi oluşturmak için bir yardımcı fonksiyon. Bu fonksiyon, ders adı, günü, saati ve sınıfı alır ve bir ders nesnesi döndürür. Ayrıca, dersin sınav bilgilerini ve notlarını da başlatır.
 
 export function createCourseObject({ courseName, day, time, classroom }) {
   return {

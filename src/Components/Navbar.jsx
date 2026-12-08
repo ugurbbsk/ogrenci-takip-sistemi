@@ -1,5 +1,7 @@
 import React from 'react';
 
+
+// Navbar componenti, uygulamanın üst kısmında yer alan navigasyon çubuğunu temsil eder.
 function Navbar({ currentUser, activeTab, setActiveTab, onLogout }) {
   return (
     <header className="navbar">

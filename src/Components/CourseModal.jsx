@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { DAYS_OF_WEEK } from '../Interfaces/courseModel';
 
+// CourseModal componenti, kullanıcıya ders ekleme veya düzenleme işlemleri için bir modal penceresi sunar. Bu modal, kullanıcıya ders adı, günü, saati ve sınıf bilgilerini girmesi için bir form sağlar.
+
 function CourseModal({ isOpen, onClose, onSave, editingCourse }) {
   const [courseName, setCourseName] = useState('');
   const [day, setDay] = useState('Pazartesi');

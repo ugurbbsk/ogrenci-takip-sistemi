@@ -7,6 +7,8 @@ import GradesPage from './Pages/GradesPage';
 import { createCourseObject } from './Interfaces/courseModel';
 import './App.css';
 
+// App componenti, uygulamanın ana bileşenidir. Kullanıcı giriş yaptıktan sonra, kullanıcıya derslerini, sınav bilgilerini ve notlarını yönetme imkanı sunar. 
+
 function App() {
   const [currentUser, setCurrentUser] = useState(() => {
     const saved = localStorage.getItem('current_user');

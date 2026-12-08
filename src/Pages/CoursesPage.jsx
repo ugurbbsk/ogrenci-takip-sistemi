@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import CourseModal from '../Components/CourseModal';
 
+// CoursesPage componenti, kullanıcıya derslerini görüntüleme, ekleme, düzenleme ve silme işlemleri için bir sayfa sunar. 
+
 function CoursesPage({ courses, onAddCourse, onUpdateCourse, onDeleteCourse }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editingCourse, setEditingCourse] = useState(null);

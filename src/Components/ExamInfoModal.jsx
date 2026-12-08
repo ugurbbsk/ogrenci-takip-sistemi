@@ -1,5 +1,8 @@
 import React, { useState, useEffect } from 'react';
 
+
+// ExamInfoModal companenti yani sınav bilgilerini düzenlemek için kullanılan bir modal penceresidir. Bu modal, kullanıcıya vize ve final sınavlarının tarih, saat ve salon bilgilerini girmesi için bir form sunar.
+
 function ExamInfoModal({ isOpen, onClose, course, onSaveExam }) {
   const [midtermDate, setMidtermDate] = useState('');
   const [midtermTime, setMidtermTime] = useState('');

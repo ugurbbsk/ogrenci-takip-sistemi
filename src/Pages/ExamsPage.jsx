@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import ExamInfoModal from '../Components/ExamInfoModal';
 
+// ExamsPage componenti, kullanıcıya vize ve final sınav tarihlerini ve salonlarını görüntüleme ve düzenleme işlemleri için bir sayfa sunar.
+
 function ExamsPage({ courses, onUpdateExamInfo }) {
   const [selectedCourse, setSelectedCourse] = useState(null);
 

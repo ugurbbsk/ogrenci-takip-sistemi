@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import GradeModal from '../Components/GradeModal';
 import { calculateCourseResult, calculateGPA } from '../utils/gradeCalculator';
 
+// GradesPage componenti, kullanıcıya vize ve final sınav notlarını görüntüleme ve düzenleme işlemleri için bir sayfa sunar.
+
 function GradesPage({ courses, onUpdateGrades }) {
   const [selectedCourse, setSelectedCourse] = useState(null);
 
