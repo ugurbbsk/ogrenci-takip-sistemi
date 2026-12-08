@@ -14,7 +14,7 @@
 - **Durum / Katman:** `AuthPage.jsx` — Başarılı Render
 - **Gözlemlenen Sonuç:** Oturum açmış bir kullanıcı (`current_user`) bulunmadığı için giriş ekranı sorunsuz şekilde yüklenmiş, "Giriş Yap" ve "Kayıt Ol" geçiş alanları aktif olarak görüntülenmiştir.
 
-| ![TC-01 Açılış Ekranı](./screnshots/acilisEkrani.png) | ![TC-01 Giriş Ekranı](./screnshots/girişEkranı.png) |
+|![TC-01 Giriş Ekranı](./screnshots/girişEkranı.png) |  ![TC-01 Açılış Ekranı](./screnshots/acilisEkrani.png) |
 
 ---
 
